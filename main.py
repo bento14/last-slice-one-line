@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Last Slice, One Line — make.fun entry.
+"""Last Slice, One Line — entry for make.fun bounty
+u-adzinsyariif-last-slice-one-line-12be72c5.
 
-Writes one line, in the voice of the last slice of pizza left in the box
-that nobody took, to /output/entry.txt.
+Writes a single one-liner, spoken by the last slice of pizza left
+in the box that nobody took, to /output/entry.txt.
 """
 
 import os
 
 LINE = (
-    "They did the maths on cutting me four ways, said 'nah', "
-    "and shut the lid \u2014 so now I play every night "
-    "to an audience of one fridge light."
+    "Everyone took a slice and left me 'for later' \u2014 later never showed, "
+    "so now I perform nightly to a sold-out crowd of one fridge light."
 )
 
 
